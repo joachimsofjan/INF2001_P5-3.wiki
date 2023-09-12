@@ -15,7 +15,7 @@ A web application that aids managers in tracking the shifts and working hours of
 * IT Administrators
 
 ### Students
-* Students
+* Music school students
 
 ## Identified requirements
 * The app should be Web-based in a language of your choosing
