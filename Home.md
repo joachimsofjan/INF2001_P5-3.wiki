@@ -1,11 +1,8 @@
-# Staff shift planning web application
-A music school has limited resources and staff members. These need to be efficiently allocated to ensure its smooth operation which can be challenging for managers. 
-
 ## Problem overview
-A staff shift management system is required to help managers of a music school schedule and manage their staff better while keeping track of time and resource constraints. This system would also be optimised for the ease of use and access for managers to aid them in planning working hours efficiently.
+A music school has limited resources and staff members. These need to be efficiently allocated to ensure its smooth operation which can be a challenging task for the school managers. To do so, a staff shift management system is required to help managers of a music school schedule and manage their staff better while keeping track of time and resource constraints. The system would also be optimised for the ease of use and access for managers to aid them in planning working hours efficiently.
 
 ## Proposed Solution
-A web application that aids managers in tracking the shifts and working hours of the staff under them. It also allows teachers to select their preferred shifts and cancel their selected shifts if they know far enough in advance.
+We propose a  web application that aids managers in tracking the shifts and working hours of the staff under them. It also allows teachers to select their preferred shifts and cancel their selected shifts if they know far enough in advance.
 
 ## Stakeholders involved
 
